@@ -1,0 +1,1 @@
+Boundary layer control achieved using suction or blowing methods can significantly reduce aerodynamic drag on an aircraft wing surface. The yawing of an aircraft, indicative of its side-to-side motion, is influenced by lateral stability and aerodynamic coupling. Flow separation on wings increases drag; devices like vortex generators or flaps help delay separation.
