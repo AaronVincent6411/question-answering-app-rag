@@ -1,0 +1,12 @@
+python-dotenv
+pymongo
+langchain
+# langchain[google-genai]
+# langchain-google-genai
+langchain-mongodb
+langchain-community
+unstructured
+gradio
+# langchain-google-vertexai
+# google-cloud-aiplatform
+sentence-transformers
